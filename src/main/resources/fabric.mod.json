@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "fabriccrate",
+  "version": "${version}",
+  "name": "Fabric Crate NBT Copier",
+  "description": "Client-side copy/paste helpers for selected item NBT and components.",
+  "authors": [
+    "fabriccrate contributors"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.fabriccrate.nbtcopy.FabricCrateClient"
+    ]
+  },
+  "mixins": [
+    "fabriccrate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "1.21.8",
+    "fabric-api": "*"
+  }
+}

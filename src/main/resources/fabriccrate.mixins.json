@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.fabriccrate.nbtcopy.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HandledScreenAccessor",
+    "HandledScreenKeyMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
